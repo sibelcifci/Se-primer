@@ -1,0 +1,111 @@
+{
+  "title": "Pod Day: yanlış karar olasılığı",
+  "target": "yanlis_karar",
+  "classes": [
+    "0",
+    "1"
+  ],
+  "class_labels": {
+    "0": "doğru karar",
+    "1": "yanlış karar"
+  },
+  "esik": 0.5,
+  "features": [
+    {
+      "name": "seviye",
+      "label": "Seviye (0 yeni, 1 orta, 2 deneyimli)",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2,
+      "example": 2.0
+    },
+    {
+      "name": "karar_no",
+      "label": "Karar no",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 3,
+      "example": 1.0
+    },
+    {
+      "name": "onceki_yanlis_sayisi",
+      "label": "Önceki yanlış sayısı",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2,
+      "example": 0.0
+    },
+    {
+      "name": "ipucu_sayisi",
+      "label": "Açılan ipucu",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 3,
+      "example": 0.0
+    },
+    {
+      "name": "ilk10sn_secenek_degistirme",
+      "label": "İlk 10 sn seçenek değiştirme",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 4,
+      "example": 1.0
+    },
+    {
+      "name": "ilk10sn_tutor_soru_sayisi",
+      "label": "İlk 10 sn tutor sorusu",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2,
+      "example": 0.0
+    }
+  ],
+  "input": {
+    "name": "input",
+    "type": "float32",
+    "shape": [
+      null,
+      6
+    ]
+  },
+  "output": {
+    "name": "probabilities",
+    "type": "float32",
+    "shape": [
+      null,
+      2
+    ]
+  },
+  "metrics": {
+    "capraz_dogrulama": {
+      "dogruluk": 0.7208,
+      "duyarlilik": 0.6783,
+      "auc": 0.7808,
+      "satir": 240
+    },
+    "en_sik_sinif_dogrulugu": 0.5208,
+    "yalniz_gercek": null
+  },
+  "kabul_esikleri": {
+    "dogruluk": 0.7,
+    "duyarlilik": 0.6,
+    "onnx_fark": 0.0001
+  },
+  "veri": {
+    "gercek_oturum": 0,
+    "sentetik_oturum": 80,
+    "sha256": "51a677a23919599ba57133bf9a890be9c86370c4ed1945d672c4f7221698dd36"
+  },
+  "katsayilar_olcekli": {
+    "seviye": -0.586,
+    "karar_no": 0.176,
+    "onceki_yanlis_sayisi": 0.703,
+    "ipucu_sayisi": -0.561,
+    "ilk10sn_secenek_degistirme": 0.676,
+    "ilk10sn_tutor_soru_sayisi": 0.338
+  },
+  "seed": 13,
+  "sklearn_version": "1.9.1",
+  "python_version": "3.12",
+  "onnx_sha256": "3e9828eda841dd1fae44d61f996713b4d3c84859131ed3c648cfa6845e392ea9"
+}
