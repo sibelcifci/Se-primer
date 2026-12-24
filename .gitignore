@@ -5,3 +5,4 @@ cypress/videos/
 cypress/screenshots/
 gelen/
 .env
+once.txt
