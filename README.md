@@ -5,7 +5,7 @@ Hyperloop test gününde nöbettesin ve üç teknik karar vereceksin. Küçük b
 - **Oyna:** https://sibelcifci.github.io/Se-primer/
 - **Veri toplama modu:** https://sibelcifci.github.io/Se-primer/?veri=1
 - **Model (Hugging Face):** eklenecek
-- **Demo video:** eklenecek
+- **Demo video:** https://youtu.be/r10TnnqqJkI
 - Geçen haftanın sürümü: `v1.0` etiketi, [demo videosu](https://drive.google.com/file/d/1YP-MT_bvnSKZbN2ZnQEx9_ACDYgJ0SWG/view?usp=sharing)
 
 ## Kurulum
