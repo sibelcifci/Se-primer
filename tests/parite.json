@@ -1,0 +1,60 @@
+{
+ "tolerans": 0.0001,
+ "vakalar": [
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.4135657846927643
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9971855878829956
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.5582360029220581
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.15121343731880188
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9866768717765808
+  }
+ ]
+}

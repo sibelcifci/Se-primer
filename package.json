@@ -1,1 +1,1 @@
-{"name":"pod-day","version":"1.0.0","scripts":{"serve":"npx http-server -p 8080","test":"cypress run"},"devDependencies":{"cypress":"^13.0.0"}}
+{"name":"pod-day","version":"2.0.0","scripts":{"serve":"http-server -p 8080 -c-1 --silent","test":"start-server-and-test serve http://localhost:8080 cypress","cypress":"cypress run"},"devDependencies":{"cypress":"^13.17.0","http-server":"^14.1.1","start-server-and-test":"^2.1.5"}}

@@ -1,0 +1,3305 @@
+{
+ "tolerans": 0.0001,
+ "vakalar": [
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.7157948017120361
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9136261940002441
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9979777336120605
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.1977686583995819
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9999277591705322
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9450503587722778
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9988471269607544
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9725420475006104
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9993525743484497
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.6687929630279541
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9775864481925964
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9156241416931152
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.2997305989265442
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9980970621109009
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9999316930770874
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999191761016846
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9999399185180664
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999628067016602
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9331936836242676
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9816970825195312
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9993149042129517
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9316436052322388
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.994234561920166
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9900320768356323
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.899258017539978
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9991968870162964
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.024974673986434937
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9954148530960083
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.1376267969608307
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.23517072200775146
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9928191304206848
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.8486940860748291
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5625499486923218
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9995982646942139
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9901753664016724
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9947317838668823
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.0034123361110687256
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.955114483833313
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.2833315134048462
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9968133568763733
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.999855637550354
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9897941946983337
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5510315895080566
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.6699733734130859
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9998726844787598
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9957042336463928
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9049993753433228
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.08563491702079773
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999080896377563
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9732643365859985
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9995627403259277
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9889639616012573
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9998559355735779
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.23984667658805847
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.954987108707428
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.5531777739524841
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9713315367698669
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9931125640869141
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.3409331142902374
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9977092146873474
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999090433120728
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9962247014045715
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.6912673711776733
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.05763298273086548
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9895544052124023
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.6652936935424805
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9990710020065308
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9878745079040527
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.7733011245727539
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.7629820108413696
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9995492696762085
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.955752968788147
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9999911785125732
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.992529571056366
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5325851440429688
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9992555379867554
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.8659615516662598
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9540982246398926
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9069315791130066
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9895952343940735
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9977944493293762
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.08751896023750305
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.16576671600341797
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.6840230226516724
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9995096921920776
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9279766082763672
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9898972511291504
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9869003891944885
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9073294401168823
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9855068922042847
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9933727979660034
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.052733033895492554
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9199545383453369
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9999579191207886
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.5877902507781982
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9767683744430542
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9871882200241089
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9977849721908569
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9023407697677612
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9316819906234741
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9864232540130615
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.6308743953704834
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9627542495727539
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.0512656569480896
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.7000691890716553
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.998822808265686
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.999924898147583
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.4040331542491913
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9496581554412842
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5089702606201172
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9976284503936768
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9465759992599487
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999954700469971
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.07596972584724426
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9985775947570801
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.8038275241851807
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9986072778701782
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9998708963394165
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.007603496313095093
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.7690558433532715
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.006782263517379761
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.38701575994491577
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9969494342803955
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9994252920150757
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9868390560150146
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9985618591308594
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.10481691360473633
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9882241487503052
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9822683334350586
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9980069398880005
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9983910322189331
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9999417662620544
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9999493360519409
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.7042746543884277
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9938290119171143
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.5611063241958618
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.23624145984649658
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.8449115753173828
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9998589754104614
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.999802827835083
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9963096380233765
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9993885159492493
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.4542964696884155
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9991222620010376
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9715235233306885
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.3557804822921753
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.1305808126926422
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.5769037008285522
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9955382943153381
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.999014139175415
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.8791515827178955
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9997506141662598
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9920425415039062
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.2838120758533478
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9976742267608643
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.6436381340026855
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9584469795227051
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9548170566558838
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9997100830078125
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9763901233673096
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9999656677246094
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.2838872969150543
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.7545504570007324
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.3247394561767578
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9995228052139282
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.6830020546913147
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9243799448013306
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5573533177375793
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9809889793395996
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9993771314620972
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9783300161361694
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.6752214431762695
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9733259081840515
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9966580271720886
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9992841482162476
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.5443347692489624
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.6188667416572571
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9980010986328125
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.026588410139083862
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999657273292542
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9951683282852173
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.989767849445343
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.38856998085975647
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9906359910964966
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9739682674407959
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9977823495864868
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9944964647293091
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.8303074836730957
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.8343774080276489
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9901136755943298
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9355184435844421
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9863199591636658
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9985942840576172
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.546394944190979
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9884601831436157
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9999955892562866
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9999988079071045
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9998550415039062
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9992129802703857
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9985541105270386
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.37544742226600647
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9977657794952393
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9987877607345581
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9895482063293457
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.974977970123291
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.5152280926704407
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9793299436569214
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9953750967979431
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.7537752985954285
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.8096669316291809
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9904383420944214
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9977087378501892
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9992612600326538
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.8404914140701294
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9869817495346069
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9795569777488708
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.993939220905304
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.8687303066253662
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.8561818599700928
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.952429473400116
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9587433934211731
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9988763928413391
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9997267127037048
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5250175595283508
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9504350423812866
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.4666467607021332
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.6984865069389343
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9955382943153381
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9639317989349365
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5675457119941711
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.999754786491394
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.8863072991371155
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9769729375839233
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9990237951278687
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.8759528398513794
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9954301118850708
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9707555174827576
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.8711167573928833
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.5035480260848999
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9988446235656738
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9929059743881226
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9181191325187683
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9953231811523438
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.7635197639465332
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9969570636749268
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.8951663374900818
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.43352991342544556
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.911247968673706
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.5653232336044312
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.05517762899398804
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.6773855090141296
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 11,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9855382442474365
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9956761598587036
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9899148941040039
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.4060724377632141
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9989432096481323
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9994954466819763
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9994966983795166
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9985189437866211
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9862775206565857
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9964090585708618
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.17299744486808777
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9009426832199097
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.37571781873703003
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.22718825936317444
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9235503077507019
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9985164403915405
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 4,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9872279167175293
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.8324095010757446
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9627542495727539
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.026588410139083862
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9594632983207703
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9993529319763184
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.8572020530700684
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 0,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.12194967269897461
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9974390268325806
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9995726346969604
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9691354036331177
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.8871185779571533
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 12,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9998235106468201
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 2,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9535587430000305
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9899445176124573
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.8200725317001343
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9998757243156433
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9959018230438232
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9739530086517334
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 3
+   },
+   "olasilik": 0.9931204319000244
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9953122138977051
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 2,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.08770808577537537
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 3,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9039783477783203
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 5,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.8344284892082214
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 3,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9764446020126343
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 10,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.9989362955093384
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 0,
+    "ilk10sn_secenek_degistirme": 5,
+    "ilk10sn_tutor_soru_sayisi": 5
+   },
+   "olasilik": 0.9968525171279907
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 2,
+    "onceki_yanlis_sayisi": 1,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 1
+   },
+   "olasilik": 0.9874448180198669
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 2,
+    "ilk10sn_secenek_degistirme": 1,
+    "ilk10sn_tutor_soru_sayisi": 0
+   },
+   "olasilik": 0.2358148992061615
+  },
+  {
+   "girdi": {
+    "seviye": 1,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 8,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9992098808288574
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 1,
+    "ilk10sn_secenek_degistirme": 9,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.9953342080116272
+  },
+  {
+   "girdi": {
+    "seviye": 0,
+    "karar_no": 3,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 4,
+    "ilk10sn_secenek_degistirme": 6,
+    "ilk10sn_tutor_soru_sayisi": 4
+   },
+   "olasilik": 0.9832171201705933
+  },
+  {
+   "girdi": {
+    "seviye": 2,
+    "karar_no": 1,
+    "onceki_yanlis_sayisi": 0,
+    "ipucu_sayisi": 6,
+    "ilk10sn_secenek_degistirme": 7,
+    "ilk10sn_tutor_soru_sayisi": 2
+   },
+   "olasilik": 0.5140493512153625
+  }
+ ]
+}
