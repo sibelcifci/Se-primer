@@ -74,3 +74,16 @@ Eşiklerden biri sağlanmazsa `train.py` hata verip durur ve model yayınlanmaz.
 
 ## Kapsam dışı (Hafta 2)
 LLM ince ayarı, ücretli barındırma, gerçek kişisel veri, kullanıcı hesabı.
+
+## Ek kararlar (24 Aralık 2026, veri toplanmadan ve model eğitilmeden önce)
+Yukarıdaki metrikler ve eşikler 5 Kasım'da yazıldığı gibi duruyor, değişmedi. Bu bölüm yalnızca açık kalan noktaları netleştirir.
+
+- **Seçenek değiştirme nasıl ölçülür:** her seçeneğin yanında "İncele" düğmesi vardır. Oyuncu A'yı inceleyip B'ye geçerse bu bir değiştirmedir. İlk inceleme sayılmaz.
+- **İpucu sayısı:** oyuncunun o nöbette kendi isteğiyle açtığı ipuçlarıdır. "Yeni başladım" seviyesinde kendiliğinden görünen ipucu sayılmaz.
+- **Ölçüm anı:** 10. saniye. Oyuncu daha önce karar verirse karar anı. `karar_suresi_sn` kaydedilir ama modele girmez, çünkü 10. saniyede henüz bilinmez (veri sızıntısı olurdu).
+- **Beş nöbet:** aynı kişi beş oturum oynayınca cevapları ezberlemesin diye dört yeni nöbet eklendi. İlk nöbet geçen haftakiyle aynıdır.
+- **Veri toplama modu (`?veri=1`):** model hiçbir şeyi değiştirmez ve oyuncuya olasılık gösterilmez. Tutor araya girseydi, tahmin etmeye çalıştığımız yanlış kararı kendisi önler ve etiketi bozardı.
+- **Eşik kapısı neye bakar:** 5 katlı çapraz doğrulamada bir oturumun satırları hep aynı katta kalır. Kapı bütün veriye bakar. Gerçek satırların sonucu ayrıca raporlanır.
+
+- **M4:** **Verilen** Hugging Face'e ulaşılamıyor, **yapıldığında** oyun açılırsa, **o zaman** repodaki kopya kullanılır. O da yoksa oyun geçen haftaki kurallarla oynanır.
+- **M5:** **Verilen** oyun veri toplama modunda, **yapıldığında** oyuncu 10 saniye bekler, **o zaman** tutor kendiliğinden konuşmaz ve oturum sonunda üç satır oluşur.
